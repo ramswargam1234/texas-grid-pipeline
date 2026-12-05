@@ -1,16 +1,16 @@
 condition,fuel,share,avg_mw,hours
-All hours,Coal,0.143552,7494.63,51894
-All hours,Natural gas,0.422926,22080.2,51894
-All hours,Nuclear,0.0891889,4656.4,51894
-All hours,Other,0.00782949,408.764,51894
-All hours,Solar,0.0973488,5082.42,51894
-All hours,Wind,0.239154,12485.8,51894
-Top 5% demand hours,Coal,0.133046,10292.2,2599
-Top 5% demand hours,Natural gas,0.490175,37918.9,2599
-Top 5% demand hours,Nuclear,0.0632601,4893.67,2599
-Top 5% demand hours,Other,0.00847935,655.944,2599
-Top 5% demand hours,Solar,0.169749,13131.4,2599
-Top 5% demand hours,Wind,0.13529,10465.8,2599
+All hours,Coal,0.143544,7494.27,51918
+All hours,Natural gas,0.42294,22081.3,51918
+All hours,Nuclear,0.0891917,4656.61,51918
+All hours,Other,0.00783884,409.258,51918
+All hours,Solar,0.0973699,5083.58,51918
+All hours,Wind,0.239115,12484,51918
+Top 5% demand hours,Coal,0.133044,10292.2,2600
+Top 5% demand hours,Natural gas,0.490151,37918,2600
+Top 5% demand hours,Nuclear,0.0632589,4893.7,2600
+Top 5% demand hours,Other,0.00851687,658.863,2600
+Top 5% demand hours,Solar,0.169688,13127,2600
+Top 5% demand hours,Wind,0.135341,10470,2600
 Uri load shed,Coal,0.168485,7723.51,72
 Uri load shed,Natural gas,0.657835,30155.7,72
 Uri load shed,Nuclear,0.0849549,3894.4,72
