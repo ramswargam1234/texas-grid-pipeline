@@ -1,7 +1,7 @@
 source,status,latest_data_utc,age_hours,warn_after,error_after,checked_at_utc
-eia_ercot_fuel_hourly,pass,2026-12-10T05:00:00+00:00,25.7,2 days,4 days,2026-12-11T06:40:30.875575Z
-eia_ercot_hourly,pass,2026-12-11T06:00:00+00:00,0.7,2 days,4 days,2026-12-11T06:40:30.875575Z
-eia_ercot_zone_hourly,warn,2026-12-09T06:00:00+00:00,48.7,2 days,4 days,2026-12-11T06:40:30.875575Z
-model_demand_forecast_hourly,pass,2026-12-11T06:00:00+00:00,0.7,3 days,7 days,2026-12-11T06:40:30.875575Z
-weather_forecast_hourly,pass,2026-12-11T23:00:00+00:00,-16.3,3 days,7 days,2026-12-11T06:40:30.875575Z
-weather_hourly,pass,2026-12-05T23:00:00+00:00,127.7,9 days,14 days,2026-12-11T06:40:30.875575Z
+eia_ercot_fuel_hourly,pass,2026-12-11T05:00:00+00:00,25.6,2 days,4 days,2026-12-12T06:36:23.376300Z
+eia_ercot_hourly,pass,2026-12-12T06:00:00+00:00,0.6,2 days,4 days,2026-12-12T06:36:23.376300Z
+eia_ercot_zone_hourly,warn,2026-12-10T06:00:00+00:00,48.6,2 days,4 days,2026-12-12T06:36:23.376300Z
+model_demand_forecast_hourly,pass,2026-12-12T06:00:00+00:00,0.6,3 days,7 days,2026-12-12T06:36:23.376300Z
+weather_forecast_hourly,pass,2026-12-12T23:00:00+00:00,-16.4,3 days,7 days,2026-12-12T06:36:23.376300Z
+weather_hourly,pass,2026-12-06T23:00:00+00:00,127.6,9 days,14 days,2026-12-12T06:36:23.376300Z
