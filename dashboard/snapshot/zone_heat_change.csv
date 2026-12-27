@@ -1,9 +1,9 @@
 zone_code,zone_label,first_year,latest_year,first_pct_per_f,latest_pct_per_f,change_pct_points,verdict,is_robust,verdict_reconciled,verdict_issue_year_out
-WEST,West (Abilene),2021,2026,1.6949,2.3598,0.6649,More heat-sensitive,True,More heat-sensitive,More heat-sensitive
-EAST,East (Tyler),2021,2026,2.3047,2.3225,0.0178,No clear change,True,No clear change,No clear change
-SOUT,Southern (Corpus Christi),2021,2026,2.8119,2.5325,-0.2794,No clear change,True,No clear change,No clear change
-FWES,Far West (Permian Basin),2021,2026,0.5118,0.2232,-0.2886,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-SCEN,South Central (Austin-San Antonio),2021,2026,2.9672,2.6497,-0.3175,No clear change,True,No clear change,No clear change
-NCEN,North Central (Dallas-Fort Worth),2021,2026,3.0368,2.4055,-0.6313,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-COAS,Coast (Houston),2021,2026,3.336,2.2093,-1.1267,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-NRTH,North (Wichita Falls),2021,2026,2.9894,1.2114,-1.778,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+WEST,West (Abilene),2021,2026,1.6949,2.3599,0.665,More heat-sensitive,True,More heat-sensitive,More heat-sensitive
+EAST,East (Tyler),2021,2026,2.3047,2.3233,0.0186,No clear change,True,No clear change,No clear change
+SOUT,Southern (Corpus Christi),2021,2026,2.8119,2.5336,-0.2783,No clear change,True,No clear change,No clear change
+FWES,Far West (Permian Basin),2021,2026,0.5118,0.2231,-0.2887,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+SCEN,South Central (Austin-San Antonio),2021,2026,2.9672,2.6511,-0.3161,No clear change,True,No clear change,No clear change
+NCEN,North Central (Dallas-Fort Worth),2021,2026,3.0368,2.4066,-0.6302,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+COAS,Coast (Houston),2021,2026,3.336,2.2106,-1.1254,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+NRTH,North (Wichita Falls),2021,2026,2.9894,1.2122,-1.7772,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
