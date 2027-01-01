@@ -1,10 +1,10 @@
 condition,fuel,share,avg_mw,hours
-All hours,Coal,0.143139,7476.68,52542
-All hours,Natural gas,0.42232,22059.4,52542
-All hours,Nuclear,0.0892516,4661.95,52542
-All hours,Other,0.00799175,417.44,52542
-All hours,Solar,0.0977722,5107.01,52542
-All hours,Wind,0.239526,12511.3,52542
+All hours,Coal,0.143113,7475.41,52566
+All hours,Natural gas,0.422244,22055.6,52566
+All hours,Nuclear,0.0892549,4662.15,52566
+All hours,Other,0.007998,417.769,52566
+All hours,Solar,0.0977862,5107.78,52566
+All hours,Wind,0.239603,12515.5,52566
 Top 5% demand hours,Coal,0.132768,10279.5,2631
 Top 5% demand hours,Natural gas,0.488965,37857.7,2631
 Top 5% demand hours,Nuclear,0.0631903,4892.46,2631
