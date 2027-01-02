@@ -1,9 +1,9 @@
 zone_code,zone_label,first_year,latest_year,first_pct_per_f,latest_pct_per_f,change_pct_points,verdict,is_robust,verdict_reconciled,verdict_issue_year_out
-WEST,West (Abilene),2021,2026,1.6949,2.3593,0.6644,More heat-sensitive,True,More heat-sensitive,More heat-sensitive
-EAST,East (Tyler),2021,2026,2.3047,2.3259,0.0212,No clear change,True,No clear change,No clear change
-SOUT,Southern (Corpus Christi),2021,2026,2.8119,2.5383,-0.2736,No clear change,True,No clear change,No clear change
+WEST,West (Abilene),2021,2026,1.6949,2.3596,0.6647,More heat-sensitive,True,More heat-sensitive,More heat-sensitive
+EAST,East (Tyler),2021,2026,2.3047,2.3269,0.0222,No clear change,True,No clear change,No clear change
+SOUT,Southern (Corpus Christi),2021,2026,2.8119,2.5395,-0.2724,No clear change,True,No clear change,No clear change
 FWES,Far West (Permian Basin),2021,2026,0.5118,0.2229,-0.2889,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-SCEN,South Central (Austin-San Antonio),2021,2026,2.9672,2.6549,-0.3123,No clear change,True,No clear change,No clear change
-NCEN,North Central (Dallas-Fort Worth),2021,2026,3.0368,2.4093,-0.6275,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-COAS,Coast (Houston),2021,2026,3.336,2.2151,-1.1209,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
-NRTH,North (Wichita Falls),2021,2026,2.9894,1.2156,-1.7738,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+SCEN,South Central (Austin-San Antonio),2021,2026,2.9672,2.656,-0.3112,No clear change,True,No clear change,No clear change
+NCEN,North Central (Dallas-Fort Worth),2021,2026,3.0368,2.4103,-0.6265,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+COAS,Coast (Houston),2021,2026,3.336,2.2162,-1.1198,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
+NRTH,North (Wichita Falls),2021,2026,2.9894,1.2164,-1.773,Less heat-sensitive,True,Less heat-sensitive,Less heat-sensitive
